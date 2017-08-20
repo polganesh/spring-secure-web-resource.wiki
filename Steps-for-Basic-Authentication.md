@@ -46,7 +46,14 @@ Please refer com.gp.UserController from this repository.
 It expose /allusers end point.
 End points defined in this controller we want to restrict.
 
-#Demo
+# Demo
+1. start spring boot application containing 
+1. Go to REST client (I prefer POST MAN) 
+when i click http://localhost:8081/allusers endpoint from this tool i got following message
+![](https://github.com/polganesh/wiki-images/blob/master/spring-secure-web-resource/1.png)
+it indicates we can not access this end point without authentication
+
+
 
 
 
