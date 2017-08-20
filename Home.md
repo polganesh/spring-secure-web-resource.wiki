@@ -10,3 +10,4 @@ I will try to explain how to introduce these features to our existing spring boo
 
 # Steps
 1. [Basic Authentication](https://github.com/polganesh/spring-secure-web-resource/wiki/Steps-for-Basic-Authentication)
+1. [Use GitHub As Authorization Server](https://github.com/polganesh/spring-secure-web-resource/wiki/Use-GitHub-As-authorization-Server)
