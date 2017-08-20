@@ -20,3 +20,23 @@ At the time of writing this page latest version of spring boot is 1.5.6 hence it
 		`</dependencies>`
 	`</dependencyManagement>`
 
+`<dependency>`
+`<groupId>org.springframework.boot</groupId>`
+`<artifactId>spring-boot-starter-web</artifactId>`
+`</dependency>`
+
+`<dependency>`
+`<groupId>org.springframework.cloud</groupId>`
+`<artifactId>spring-cloud-starter-oauth2</artifactId>`
+`</dependency>`
+`<dependency>`
+`<groupId>org.springframework.cloud</groupId>`
+`<artifactId>spring-cloud-starter-security</artifactId>`
+`</dependency>`
+
+# We have added Rest Controller in our application
+please refer com.gp.UserController from this repository
+it expose /allusers end point
+
+
+
