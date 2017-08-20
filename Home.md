@@ -1,0 +1,12 @@
+Welcome to the spring-secure-web-resource wiki!
+
+# Problem Statement
+following are common problems observed by REST endpoint provider
+* End Point is available to whole world when expose on internet
+* Unable to provide access to user for specific amount of time
+
+# Solution
+I will try to explain how to introduce these features to our existing spring boot application
+
+# Steps
+## For Basic Authentication
