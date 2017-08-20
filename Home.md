@@ -9,4 +9,4 @@ following are common problems observed by REST endpoint provider
 I will try to explain how to introduce these features to our existing spring boot application
 
 # Steps
-## For Basic Authentication
+1. [Basic Authentication](https://github.com/polganesh/spring-secure-web-resource/wiki/Steps-for-Basic-Authentication)
