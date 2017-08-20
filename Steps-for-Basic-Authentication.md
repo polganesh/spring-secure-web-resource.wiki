@@ -1,3 +1,4 @@
+Code for this can be downloaded by cloning Tag 1_Basic_authentication_without_token 
 # Add following dependencies,parent,dependency management in pom.xml
 
 ```xml
