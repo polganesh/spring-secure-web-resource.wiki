@@ -51,7 +51,7 @@ End points defined in this controller we want to restrict.
 1. Go to REST client (I prefer POST MAN) 
 when i click http://localhost:8081/allusers endpoint from this tool i got following message
 ![](https://github.com/polganesh/wiki-images/blob/master/spring-secure-web-resource/1.png)
-it indicates we are authorize to access this end point.
+it indicates we are not authorize to access this end point.
  For time being in order to access this end point we will add authentication details available from console.
 ![](https://github.com/polganesh/wiki-images/blob/master/spring-secure-web-resource/2.png)
 
