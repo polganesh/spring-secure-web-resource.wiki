@@ -56,7 +56,7 @@ it indicates we are not authorize to access this end point.
 ![](https://github.com/polganesh/wiki-images/blob/master/spring-secure-web-resource/2.png)
 
 when we select Authorization as Basic Auth and provide password available from console then we can able to access this end point.
-![](https://github.com/polganesh/wiki-images/blob/master/spring-secure-web-resource/3.png)
+![](https://github.com/polganesh/wiki-images/blob/master/spring-secure-web-resource/3.jpg)
 
 
 
