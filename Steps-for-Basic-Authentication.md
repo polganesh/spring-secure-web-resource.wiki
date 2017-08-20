@@ -41,10 +41,12 @@ At the time of writing this page latest version of spring boot is 1.5.6 hence it
 	</dependencies>
 ```
 
-# We have added Rest Controller in our application
+# Rest Controller
 Please refer com.gp.UserController from this repository.
 It expose /allusers end point.
 End points defined in this controller we want to restrict.
+
+#Demo
 
 
 
